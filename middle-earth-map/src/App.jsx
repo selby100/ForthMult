@@ -144,7 +144,7 @@ export default function App() {
     <div className="flex h-full flex-col bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
       {/* Header */}
       <header className="flex h-12 shrink-0 items-center justify-between border-b border-zinc-200 px-4 dark:border-zinc-800">
-        <h1 className="font-serif text-lg tracking-wide">Middle-earth</h1>
+        <h1 className="font-serif text-lg tracking-wide">Middle-earthy</h1>
         <div className="flex items-center gap-1">
           <button
             onClick={() => setListOpen((o) => !o)}
