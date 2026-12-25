@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+html, body, #root { height: 100%; }
+body { margin: 0; }
+
+@keyframes pin-drop {
+  0% { transform: translate(-50%, -100%) translateY(-40px); opacity: 0; }
+  60% { transform: translate(-50%, -100%) translateY(4px); opacity: 1; }
+  80% { transform: translate(-50%, -100%) translateY(-6px); }
+  100% { transform: translate(-50%, -100%) translateY(0); }
+}
+@keyframes pin-ring {
+  0% { transform: translate(-50%, -50%) scale(0.3); opacity: 0.9; }
+  100% { transform: translate(-50%, -50%) scale(2.6); opacity: 0; }
+}
+@keyframes pin-fade { 0%, 85% { opacity: 1; } 100% { opacity: 0; } }
+
+.pin-drop { animation: pin-drop 0.55s ease-out both; }
+.pin-ring { animation: pin-ring 1.2s ease-out infinite; }
+.pin-life { animation: pin-fade 4s linear both; }
